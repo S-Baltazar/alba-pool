@@ -219,7 +219,7 @@ export default function MenuSection() {
                     <h3 className="font-[family-name:var(--font-display)] text-base font-bold text-[var(--text-primary)]">
                       {item.name}
                     </h3>
-                    <p className="mt-1.5 truncate text-xs text-[var(--text-secondary)]">
+                    <p className="mt-1.5 text-xs leading-relaxed text-[var(--text-secondary)]">
                       {item.description}
                     </p>
                   </div>
