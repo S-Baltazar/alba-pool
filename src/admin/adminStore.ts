@@ -16,14 +16,14 @@ export const MAX_VERSIONS = 20;
 export const MAX_MEDIA = 30;
 
 export const BUILTIN_IMAGES = [
-  { id: 'builtin-mesasfinal', name: 'Portada Mesas Final', src: '/images/mesasfinal.jpg' },
-  { id: 'builtin-lugar2', name: 'Salón Starway LED', src: '/images/lugar2.jpg' },
-  { id: 'builtin-bolas2', name: 'Bolas LED Verde', src: '/images/bolas2.jpg' },
-  { id: 'builtin-mesas2', name: 'Luminarias Cenitales', src: '/images/mesas2.jpg' },
-  { id: 'builtin-mesas', name: 'Zona Lounge & Sillones', src: '/images/mesas.jpg' },
-  { id: 'builtin-mesapool', name: 'Salón General & Barra', src: '/images/mesapool.jpg' },
-  { id: 'builtin-lugar', name: 'Boxes Laterales', src: '/images/lugar.jpg' },
-  { id: 'builtin-bolas', name: 'Bolas de Torneo', src: '/images/bolas.jpg' },
+  { id: 'builtin-mesasfinal', name: 'Portada Mesas Final', src: 'images/mesasfinal.jpg' },
+  { id: 'builtin-lugar2', name: 'Salón Starway LED', src: 'images/lugar2.jpg' },
+  { id: 'builtin-bolas2', name: 'Bolas LED Verde', src: 'images/bolas2.jpg' },
+  { id: 'builtin-mesas2', name: 'Luminarias Cenitales', src: 'images/mesas2.jpg' },
+  { id: 'builtin-mesas', name: 'Zona Lounge & Sillones', src: 'images/mesas.jpg' },
+  { id: 'builtin-mesapool', name: 'Salón General & Barra', src: 'images/mesapool.jpg' },
+  { id: 'builtin-lugar', name: 'Boxes Laterales', src: 'images/lugar.jpg' },
+  { id: 'builtin-bolas', name: 'Bolas de Torneo', src: 'images/bolas.jpg' },
 ];
 
 export interface MediaItem {

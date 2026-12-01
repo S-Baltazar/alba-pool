@@ -208,7 +208,7 @@ export default function Header() {
             </a>
 
             <a
-              href="/admin"
+              href="#/admin"
               onClick={() => setMenuOpen(false)}
               className="flex items-center justify-center gap-1.5 border border-[var(--border-strong)] bg-[var(--bg-void)] px-4 py-3 font-[family-name:var(--font-mono)] text-[11px] font-semibold tracking-[0.1em] text-[var(--text-secondary)] uppercase hover:text-[var(--text-primary)]"
             >

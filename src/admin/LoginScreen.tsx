@@ -102,7 +102,7 @@ export default function LoginScreen({ onLoggedIn }: LoginScreenProps) {
           </button>
 
           <a
-            href="/"
+            href="./"
             className="inline-flex items-center gap-1 font-[family-name:var(--font-mono)] text-[11px] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />

@@ -206,7 +206,7 @@ function AdminShell({ user, onLoggedOut }: { user: string; onLoggedOut: () => vo
 
         <div className="space-y-2 border-t border-[var(--border-hairline)] p-4">
           <a
-            href="/?preview=local"
+            href="./?preview=local"
             target="_blank"
             rel="noopener noreferrer"
             className="flex w-full items-center justify-center gap-2 border border-[var(--border-strong)] bg-[var(--bg-void)] px-3 py-2 font-[family-name:var(--font-mono)] text-[11px] text-[var(--text-primary)] uppercase hover:border-[var(--led-cyan)] hover:text-[var(--led-cyan)]"
@@ -216,7 +216,7 @@ function AdminShell({ user, onLoggedOut }: { user: string; onLoggedOut: () => vo
           </a>
 
           <a
-            href="/"
+            href="./"
             className="flex w-full items-center justify-center gap-2 border border-[var(--border-hairline)] px-3 py-2 font-[family-name:var(--font-mono)] text-[11px] text-[var(--text-secondary)] uppercase hover:text-[var(--text-primary)]"
           >
             Ir al sitio público
@@ -432,7 +432,7 @@ function SalonPanel({
       title: 'Nuevo espacio del salón',
       spec: 'EQUIPAMIENTO · ABASTO',
       description: 'Descripción del sector o equipamiento.',
-      image: '/images/lugar2.jpg',
+      image: 'images/lugar2.jpg',
       alt: 'Vista del salón Alba Pool',
       ledColor: 'cyan',
     };
@@ -618,7 +618,7 @@ function GalleryPanel({
       category: 'SALÓN',
       name: 'Nuevo sector',
       description: 'Descripción del sector del salón.',
-      image: '/images/mesas.jpg',
+      image: 'images/mesas.jpg',
     };
     update((prev) => ({ ...prev, featured: [next, ...prev.featured] }));
   };

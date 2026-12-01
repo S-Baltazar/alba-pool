@@ -111,7 +111,7 @@ export function defaultContent(): AlbaSiteContent {
       whatsappMessage: 'Hola Alba Pool! Quiero consultar por mesas y horarios.',
     },
     hero: {
-      image: '/images/mesasfinal.jpg',
+      image: 'images/mesasfinal.jpg',
       imageAlt: 'Mesas Starway con paño azul eléctrico bajo iluminación LED arquitectónica en Alba Pool',
       noTurnsLabel: 'SIN TURNOS PREVIOS',
       headlineLine1: 'ALBA',

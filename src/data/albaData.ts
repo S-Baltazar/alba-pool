@@ -39,7 +39,7 @@ export const SALON_SLIDES: EditorialSlide[] = [
     spec: 'PAÑO AZUL ELÉCTRICO · NIVELACIÓN MILIMÉTRICA',
     description:
       'Mesas Starway con paños rápidos mantenidos a diario para garantizar rodamiento limpio y respuesta uniforme en cada banda.',
-    image: '/images/lugar2.jpg',
+    image: 'images/lugar2.jpg',
     alt: 'Mesas Starway con paño azul bajo marcos LED azules y magenta en Alba Pool',
     ledColor: 'blue',
   },
@@ -50,7 +50,7 @@ export const SALON_SLIDES: EditorialSlide[] = [
     spec: 'EQUIPAMIENTO COMPLETO · TACOS NUEVOS',
     description:
       'Juegos de bolas pulidos, tacos nuevos con suelas en óptimo estado y paños impecables para jugar en serio toda la noche.',
-    image: '/images/bolas2.jpg',
+    image: 'images/bolas2.jpg',
     alt: 'Bolas de pool sobre paño azul bajo iluminación LED verde en Alba Pool',
     ledColor: 'green',
   },
@@ -61,7 +61,7 @@ export const SALON_SLIDES: EditorialSlide[] = [
     spec: 'MARCOS HEXAGONALES · ÓPTICA DEDICADA',
     description:
       'Plafones cenitales rodeados por marcos LED perimetrales que iluminan toda la superficie de juego sin encandilar.',
-    image: '/images/mesas2.jpg',
+    image: 'images/mesas2.jpg',
     alt: 'Luminarias cenitales y marcos LED azules sobre mesas Starway en Alba Pool',
     ledColor: 'cyan',
   },
@@ -72,7 +72,7 @@ export const SALON_SLIDES: EditorialSlide[] = [
     spec: 'DESCANSO ENTRE PARTIDAS · BARRA INTEGRADA',
     description:
       'Boxes con sillones de cuero, mesas de mármol negro e iluminación LED lineal roja y cyan a metros de la barra.',
-    image: '/images/mesas.jpg',
+    image: 'images/mesas.jpg',
     alt: 'Zona lounge con sillones, mesas de mármol y tubos LED en Alba Pool',
     ledColor: 'red',
   },
@@ -83,7 +83,7 @@ export const SALON_SLIDES: EditorialSlide[] = [
     spec: 'ABIERTO TODOS LOS DÍAS · 14:00 A 08:00 HS',
     description:
       'Espacio generoso entre mesas, sector de snooker/carambola verde y heladeras iluminadas activas hasta las 8 de la mañana.',
-    image: '/images/mesapool.jpg',
+    image: 'images/mesapool.jpg',
     alt: 'Vista general del salón de Alba Pool con mesas azules, mesa verde y barra al fondo',
     ledColor: 'cyan',
   },
@@ -94,7 +94,7 @@ export const SALON_SLIDES: EditorialSlide[] = [
     spec: 'MANTENIMIENTO CONTINUO · ABASTO, CABA',
     description:
       'Salón y baños impecables desde la apertura a las 14:00 hasta el cierre de la madrugada en Av. Corrientes 3328.',
-    image: '/images/lugar.jpg',
+    image: 'images/lugar.jpg',
     alt: 'Perspectiva de las mesas Starway y boxes laterales en Alba Pool',
     ledColor: 'blue',
   },
@@ -115,35 +115,35 @@ export const FEATURED_BAR_ITEMS: FeaturedBarItem[] = [
     category: 'LOUNGE',
     name: 'Zona Lounge & Sillones',
     description: 'Boxes con sillones de cuero, mesas de mármol e iluminación LED lineal.',
-    image: '/images/mesas.jpg',
+    image: 'images/mesas.jpg',
   },
   {
     id: 'feat-salon',
     category: 'SALÓN',
     name: 'Salón Principal & Barra',
     description: 'Mesas azules, sector de carambola y barra activa hasta las 08:00 hs.',
-    image: '/images/mesapool.jpg',
+    image: 'images/mesapool.jpg',
   },
   {
     id: 'feat-torneo',
     category: 'EQUIPAMIENTO',
     name: 'Bolas & Paños de Torneo',
     description: 'Juegos de bolas pulidos y paños rápidos mantenidos a diario.',
-    image: '/images/bolas.jpg',
+    image: 'images/bolas.jpg',
   },
   {
     id: 'feat-starway',
     category: 'MESAS',
     name: 'Mesas Starway Calibradas',
     description: 'Espacio generoso entre mesas para jugar cómodo toda la noche.',
-    image: '/images/lugar.jpg',
+    image: 'images/lugar.jpg',
   },
   {
     id: 'feat-iluminacion',
     category: 'ILUMINACIÓN',
     name: 'Óptica LED Sin Sombras',
     description: 'Marcos LED perimetrales que iluminan de forma uniforme cada jugada.',
-    image: '/images/bolas2.jpg',
+    image: 'images/bolas2.jpg',
   },
 ];
 

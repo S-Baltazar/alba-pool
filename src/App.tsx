@@ -13,7 +13,8 @@ const AdminApp = lazy(() => import('./admin/AdminApp'));
 function isAdminRoute(): boolean {
   if (typeof window === 'undefined') return false;
   return (
-    window.location.pathname.startsWith('/admin') ||
+    window.location.pathname.endsWith('/admin') ||
+    window.location.pathname.endsWith('/admin/') ||
     window.location.hash.startsWith('#/admin')
   );
 }

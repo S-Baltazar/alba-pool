@@ -59,7 +59,7 @@ export default function Footer() {
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
               <a
-                href="/admin"
+                href="#/admin"
                 className="inline-flex items-center gap-1 text-[var(--text-muted)] transition-colors hover:text-[var(--led-cyan)]"
               >
                 <ShieldCheck className="h-3.5 w-3.5" />
