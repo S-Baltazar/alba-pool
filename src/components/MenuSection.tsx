@@ -44,26 +44,48 @@ export default function MenuSection() {
     const el = featuredTrackRef.current;
     if (!el) return;
     const step = Math.max(280, el.clientWidth * 0.45);
-    if (direction === 1 && el.scrollLeft + el.clientWidth >= el.scrollWidth - 16) {
-      el.scrollTo({ left: 0, behavior: 'smooth' });
-    } else {
-      el.scrollBy({ left: direction * step, behavior: 'smooth' });
+    const half = el.scrollWidth / 2;
+    if (direction === -1 && el.scrollLeft <= 16 && half > 0) {
+      el.scrollLeft += half;
     }
+    el.scrollBy({ left: direction * step, behavior: 'smooth' });
   };
 
+  // Continuous smooth infinite motion for "EL SALÓN EN IMÁGENES", pauses on hover/drag
   useEffect(() => {
-    if (!components.featuredMenu || isPaused || isDragging) return;
-    const id = window.setInterval(() => {
+    if (!components.featuredMenu || isPaused || isDragging || featured.length === 0) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    let rafId = 0;
+    let lastTime = performance.now();
+    let carry = 0;
+    const SPEED_PX_PER_SEC = 48;
+
+    const tick = (now: number) => {
       const el = featuredTrackRef.current;
-      if (!el) return;
-      if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 16) {
-        el.scrollTo({ left: 0, behavior: 'smooth' });
-      } else {
-        el.scrollBy({ left: Math.max(280, el.clientWidth * 0.36), behavior: 'smooth' });
+      const dt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+
+      if (el) {
+        const half = el.scrollWidth / 2;
+        if (half > el.clientWidth) {
+          carry += SPEED_PX_PER_SEC * dt;
+          const wholePx = Math.floor(carry);
+          if (wholePx >= 1) {
+            carry -= wholePx;
+            el.scrollLeft += wholePx;
+            if (el.scrollLeft >= half) {
+              el.scrollLeft -= half;
+            }
+          }
+        }
       }
-    }, 3600);
-    return () => window.clearInterval(id);
-  }, [components.featuredMenu, isPaused, isDragging]);
+      rafId = window.requestAnimationFrame(tick);
+    };
+
+    rafId = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [components.featuredMenu, isPaused, isDragging, featured.length]);
 
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     const el = featuredTrackRef.current;
@@ -194,14 +216,15 @@ export default function MenuSection() {
               onPointerMove={handlePointerMove}
               onPointerUp={stopDrag}
               onPointerLeave={stopDrag}
-              className={`no-scrollbar mt-5 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3 select-none focus:outline-none ${
+              className={`no-scrollbar mt-5 flex gap-4 overflow-x-auto pb-3 select-none focus:outline-none ${
                 isDragging ? 'cursor-grabbing' : 'cursor-grab'
               }`}
             >
-              {featured.map((item) => (
+              {[...featured, ...featured].map((item, idx) => (
                 <article
-                  key={item.id}
-                  className="group w-[78%] shrink-0 snap-start border border-[var(--border-hairline)] bg-[var(--bg-void)] transition-all duration-300 ease-arch hover:border-[var(--led-cyan)]/60 hover:shadow-[0_0_24px_rgba(0,229,255,0.14)] sm:w-[44%] lg:w-[30%]"
+                  key={`${item.id}-${idx}`}
+                  aria-hidden={idx >= featured.length ? true : undefined}
+                  className="group w-[78%] shrink-0 border border-[var(--border-hairline)] bg-[var(--bg-void)] transition-all duration-300 ease-arch hover:border-[var(--led-cyan)]/60 hover:shadow-[0_0_24px_rgba(0,229,255,0.14)] sm:w-[44%] lg:w-[30%]"
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[var(--border-hairline)]">
                     <img
